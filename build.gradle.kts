@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.kisandrishti"
+    namespace = "com.example.safeplaycommunity"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.kisandrishti"
+        applicationId = "com.example.safeplaycommunity"
         minSdk = 21
         targetSdk = 34
         versionCode = 1
